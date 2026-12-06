@@ -49,5 +49,3 @@ layout.addWidget(eval_btn)
 window.setLayout(layout)
 window.show()
 sys.exit(app.exec())
-
-
